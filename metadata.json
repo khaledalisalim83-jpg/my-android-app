@@ -1,0 +1,6 @@
+{
+  "name": "المحسني",
+  "description": "تطبيق عربي لإنشاء فيديوهات الذكاء الاصطناعي مجاناً من النصوص والمشاهد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
